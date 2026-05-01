@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-    baseURL: 'https://team-task-manager-full-stack-production-8818.up.railway.app/', // Change this to your Railway URL later
+    baseURL: 'https://team-task-manager-full-stack-production-8818.up.railway.app/api', // Change this to your Railway URL later
 });
 
 // Automatically attach the token to all requests if it exists
