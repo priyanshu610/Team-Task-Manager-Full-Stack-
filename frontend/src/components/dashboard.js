@@ -1,10 +1,8 @@
 import { useState, useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
 import api from '../api';
 
 // ─── MAIN SHELL ───────────────────────────────────────────────────────────────
 const ProjectHub = () => {
-  const navigate = useNavigate();
   const accountType = localStorage.getItem('userRole');
   const userAlias = localStorage.getItem('displayName');
 
@@ -116,7 +114,6 @@ const ManagerConsole = () => {
   const now = new Date();
   const overdueTasks = tasks.filter(t => t.dueDate && new Date(t.dueDate) < now && t.status !== 'Completed');
   const pendingTasks = tasks.filter(t => t.status === 'Pending');
-  const completedTasks = tasks.filter(t => t.status === 'Completed');
 
   const tabs = ['overview', 'projects', 'tasks', 'assign'];
 
